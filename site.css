@@ -272,7 +272,8 @@ h1 em,h2 em{font-style:normal;color:var(--leaf)}
 .foot li{margin-bottom:9px;font-size:.92rem}
 .foot a{text-decoration:none;color:#fff}
 .foot a:hover{color:var(--leaf)}
-.foot address{font-style:normal;font-size:.92rem;line-height:1.7}
+.foot address{font-style:normal;font-size:.92rem;line-height:1.7;margin-bottom:18px}
+.foot .foot-hours li{margin:0;line-height:1.7}
 .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding:22px 0 30px;border-top:1px solid rgba(255,255,255,.1);font-size:.84rem}
 .foot-bottom nav{display:flex;gap:22px}
 
