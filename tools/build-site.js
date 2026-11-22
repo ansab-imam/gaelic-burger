@@ -365,7 +365,11 @@ ${[1, 2].map(() => ['Best Burger in Leinster 2021', 'Best Gourmet Burger Special
   <section class="wrap section section-tight" aria-labelledby="fresh-h">
     <div class="split flip">
       <div class="split-art video">
-        <iframe src="https://www.tiktok.com/player/v1/7592948758321663254?music_info=1&amp;description=1&amp;muted=1" title="Gaelic Burger set-up video on TikTok" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <a class="video-poster" href="https://www.tiktok.com/@gaelicburger/video/7592948758321663254" ${ext} aria-label="Watch our set-up video on TikTok">
+          <img src="/images/chips-cut.webp" alt="A whole potato being cut into fresh chips at the Gaelic Burger truck" width="544" height="960" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+          <span class="video-tag">Watch on TikTok</span>
+        </a>
       </div>
       <div class="split-copy">
         <p class="kicker">See our set-up</p>
