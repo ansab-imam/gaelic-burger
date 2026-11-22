@@ -363,3 +363,4 @@ h1,h2{text-wrap:balance}
 .video-poster .play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
 .video-poster .play::after{content:"";position:absolute;left:31px;top:24px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent var(--bottle)}
 .video-tag{position:absolute;left:16px;bottom:16px;padding:8px 14px;border-radius:999px;background:rgba(11,74,40,.85);color:#fff;font-size:.85rem;font-weight:600}
+video.video-poster{display:block;width:100%;aspect-ratio:544/960;object-fit:cover;background:var(--bottle)}
