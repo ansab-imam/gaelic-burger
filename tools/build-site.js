@@ -18,7 +18,7 @@ const SOCIAL = {
   LinkedIn: 'https://www.linkedin.com/company/gaelic-burger',
   Tripadvisor: 'https://www.tripadvisor.com/Restaurant_Review-g551559-d23295632-Reviews-Gaelic_Burger_Coffee-Naas_County_Kildare.html',
 };
-const NAV = [['/', 'Home'], ['/menu', 'Menu'], ['/about', 'Our Story'], ['/events', 'Events'], ['/contact', 'Visit Us']];
+const NAV = [['/', 'Home'], ['/menu', 'Menu'], ['/about', 'Our Story'], ['/events', 'Events'], ['/franchise', 'Franchise'], ['/contact', 'Visit Us']];
 const ext = 'target="_blank" rel="noopener"';
 
 const icons = `<svg width="0" height="0" class="defs" aria-hidden="true">
@@ -548,6 +548,59 @@ ${orderBand}`,
   </section>
 
 ${orderBand}`,
+  },
+  {
+    slug: 'franchise',
+    title: 'Franchise | Register Your Interest | Gaelic Burger, Naas',
+    desc: `Interested in a Gaelic Burger franchise? Award-winning, 100% Irish owned gourmet burgers from Naas, Co. Kildare. Call ${PHONE} to register your interest.`,
+    schema: crumbs('Franchise', 'franchise'),
+    top: pageHero({
+      name: 'Franchise',
+      kicker: 'Franchise with us',
+      h1: 'Bring Gaelic Burger to <em>your town.</em>',
+      lede: 'Interested in opening a Gaelic Burger of your own? Give us a call and tell us where you have in mind.',
+      art: `<picture><source srcset="/images/truck-night.webp" type="image/webp"><img class="capsule" src="/images/truck-night.jpg" alt="Queue at the Gaelic Burger truck at a night event" width="467" height="428"></picture>`,
+      cta: `
+        <a class="pill pill-leaf" href="${TEL}">Register your interest</a>
+        <a class="call" href="${TEL}"><span class="call-dot"><svg aria-hidden="true"><use href="#phone"/></svg></span>${PHONE}</a>`,
+    }),
+    body: `  <section class="wrap section section-tight" aria-labelledby="fr-why-h">
+    <div class="split">
+      <div class="split-art">
+      ${pic('truck-day', 'Customers ordering at the Gaelic Burger truck in Newhall, Naas', 640, 480)}
+        <span class="badge-round">100%<br>Irish<br>Owned</span>
+      </div>
+      <div class="split-copy">
+        <p class="kicker">Why Gaelic Burger</p>
+        <h2 id="fr-why-h">A name people <em>already love.</em></h2>
+        <p>Gaelic Burger is 100% Irish owned and based in Newhall, Naas. Our burgers are cooked to order, our chips are cut fresh from Irish grown potatoes, and the truck goes out to events too.</p>
+        <ul class="ticks">
+          <li>Award-winning gourmet burgers</li>
+          <li>Rated 4.7 from 454 Google reviews</li>
+          <li>Breakfast, burgers and coffee, seven days a week</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section section-tight" aria-labelledby="fr-awards-h">
+    <div class="head"><p class="kicker">Recognition</p><h2 id="fr-awards-h">Award-winning, <em>two years running.</em></h2></div>
+    ${awards}
+  </section>
+
+  <section class="wrap section section-tight center" aria-labelledby="fr-tell-h">
+    <div class="head">
+      <p class="kicker">Register your interest</p>
+      <h2 id="fr-tell-h">What to <em>tell us.</em></h2>
+      <p>When you call, have these three things ready.</p>
+    </div>
+    <ul class="grid3">
+      <li class="card">${sham}<h3>About you</h3><p>Your name, how to reach you and what you do now.</p></li>
+      <li class="card">${sham}<h3>Your location</h3><p>The town or area you have in mind.</p></li>
+      <li class="card">${sham}<h3>Your experience</h3><p>Any time you've spent in food, hospitality or running a business.</p></li>
+    </ul>
+    <div class="cta"><a class="pill pill-leaf" href="${TEL}">Call ${PHONE}</a></div>
+  </section>`,
   },
   {
     slug: 'contact',
